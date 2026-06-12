@@ -1,0 +1,6 @@
+{
+"name":"飛花令",
+"short_name":"飛花令",
+"display":"standalone",
+"start_url":"./index.html"
+}
